@@ -14,7 +14,7 @@
 	},
 	"type": "module",
 	"engines": {
-		"node": ">=22.17"
+		"node": ">=24.22"
 	},
 	"scripts": {
 		"dev": "vite dev",
@@ -31,18 +31,18 @@
 	"sideEffects": [
 		"**/*.css"
 	],
-	"svelte": "./dist/index.js",
-	"types": "./dist/index.d.ts",
+	"svelte": "./dist/src/index.js",
+	"types": "./dist/types/index.d.ts",
 	"exports": {
 		".": {
-			"types": "./dist/index.d.ts",
-			"svelte": "./dist/index.js",
-			"default": "./dist/index.js"
+			"types": "./dist/types/index.d.ts",
+			"svelte": "./dist/src/index.js",
+			"default": "./dist/src/index.js"
 		},
 		"./editor": {
-			"types": "./dist/editor.d.ts",
-			"svelte": "./dist/editor.js",
-			"default": "./dist/editor.js"
+			"types": "./dist/types/editor.d.ts",
+			"svelte": "./dist/src/editor.js",
+			"default": "./dist/src/editor.js"
 		},
 		"./package.json": "./package.json"
 	},
@@ -55,13 +55,14 @@
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "^4.0.0",
-		"@sveltejs/kit": "^3.0.0",
-		"@sveltejs/package": "^3.0.0",
+		"@sveltejs/kit": "^3.5.0",
+		"@sveltejs/package": "^4.0.0",
+		"@sveltejs/ts-content-mapper": "^0.2.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"publint": "^0.3.2",
-		"svelte": "^5.57.1",
-		"svelte-check": "^4.7.6",
-		"typescript": "^6.0.3",
+		"svelte": "^5.60.0",
+		"svelte-check": "^4.8.0",
+		"typescript": "^7.1.0",
 		"vite": "^8.2.2",
 		"vitest": "^5.0.1"
 	},
