@@ -12,5 +12,6 @@
 		"module": "NodeNext",
 		"moduleResolution": "NodeNext"
 	},
-	"include": ["src", "vite.config.ts"]
+	"include": ["src", "vite.config.ts"],
+	"contentMappers": [{ "package": "@sveltejs/ts-content-mapper" }]
 }
